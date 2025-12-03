@@ -1,0 +1,16 @@
+{
+  "name": "advanced-cypress-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advanced Automation Techniques with Cypress (hooks, POM, file ops, retries, Mochawesome, Cloud)",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "test:record": "cypress run --record",
+    "report:open": "npx serve mochawesome-report || npx http-server mochawesome-report || echo 'Open mochawesome-report/index.html'"
+  },
+  "devDependencies": {
+    "cypress": "^13.7.3",
+    "cypress-mochawesome-reporter": "^3.8.3"
+  }
+}
