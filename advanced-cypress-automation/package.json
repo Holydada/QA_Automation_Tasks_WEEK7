@@ -10,7 +10,7 @@
     "report:open": "npx serve mochawesome-report || npx http-server mochawesome-report || echo 'Open mochawesome-report/index.html'"
   },
   "devDependencies": {
-    "cypress": "^13.7.3",
+    "cypress": "^14.5.4",
     "cypress-mochawesome-reporter": "^3.8.3"
   }
 }
